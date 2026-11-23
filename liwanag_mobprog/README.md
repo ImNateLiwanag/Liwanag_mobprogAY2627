@@ -1,0 +1,5 @@
+# liwanag_mobprog
+
+Liwanag Milan Nathaniel A.| INF 247 | ACTLAB#1
+
+To display images dynamically in the newsfeed card, I did a check if a post had an image so that the post displayed only where the image is present and leaves no gap where there is no image. For posts with an image, it displays the image using the image widget from the images folder in my project. In case there are no images or loading issues, then the placeholder will be shown. Circle avatar is used for displaying profile pictures as it gives a complete look at the feed as we normally see it. It took some trial and error to get this done because I had my project folder in a folder of the same name as my project, which gave problems with file path and commands. Apart from that, I faced further problems due to file/widget name mismatch, unwanted package, and Android emulator that didn't run initially. Once I accessed the proper folder, added my images folder in the pubspec, solved the above problems and ran the application on chrome, I was able to view the output 
